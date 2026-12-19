@@ -1,7 +1,6 @@
 {
   "upload_type": "software",
   "title": "open-rtp-spec: RTP disclosure file, version 0.1 (draft)",
-  "version": "0.1",
   "language": "eng",
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -21,11 +20,19 @@
     "online casinos",
     "specification",
     "JSON Schema",
-    "well-known URI"
+    "well-known URI",
+    "slot machines",
+    "online gambling"
   ],
   "related_identifiers": [
     {
       "identifier": "https://slotaudit.com/casinos",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://slotaudit.com/data",
       "relation": "isSupplementTo",
       "scheme": "url",
       "resource_type": "dataset"
