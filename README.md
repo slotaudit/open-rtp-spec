@@ -1,6 +1,6 @@
 # open-rtp-spec
 
-A draft format for one JSON file in which a licensed online casino can list, per game, the theoretical RTP (return to player) of the version it offers:
+A draft format, written by SlotAudit (https://slotaudit.com), for one JSON file in which a licensed online casino can list, per game, the theoretical RTP (return to player) of the version it offers:
 
 ```
 https://<host>/.well-known/rtp-disclosure.json
@@ -21,6 +21,19 @@ Many slots exist in several certified versions with different RTPs, and the casi
 
 SlotAudit (https://slotaudit.com), which reads the RTP that licensed casinos state on their public game pages (https://slotaudit.com/casinos) and found that this takes opening one page per game. The draft is not tied to SlotAudit: anyone may implement, read or change it under its licence.
 
+## Related
+
+- [slotaudit-data](https://github.com/slotaudit/slotaudit-data): every counted round of every study and the casino table (CC BY 4.0)
+- [rtp-changelog](https://github.com/slotaudit/rtp-changelog): the dated record of what casinos state, one file per casino
+- [slotaudit-mcp](https://github.com/slotaudit/slotaudit-mcp): a read-only MCP server over the same data
+- [slotauditr](https://github.com/slotaudit/slotauditr): an R package to load the rounds and replay them as sessions
+
+All of them come from https://slotaudit.com, organisation https://github.com/slotaudit.
+
 ## Licence
 
 Specification, schema and example: CC BY 4.0. Validator code: MIT. See `LICENSE` and `cli/LICENSE`.
+
+## How to cite
+
+SlotAudit, *RTP disclosure file, version 0.1 (draft)*, 19 December 2026, https://github.com/slotaudit/open-rtp-spec. `CITATION.cff` has the details.

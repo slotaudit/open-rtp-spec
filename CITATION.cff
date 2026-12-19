@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you refer to this draft, please cite it as below."
+type: software
+title: "open-rtp-spec: RTP disclosure file, version 0.1 (draft)"
+version: "0.1"
+date-released: 2026-12-19
+authors:
+  - family-names: Karajanov
+    given-names: Matze
+    affiliation: SlotAudit
+    website: https://slotaudit.com
+license:
+  - CC-BY-4.0
+  - MIT
+url: "https://slotaudit.com/casinos"
+repository-code: "https://github.com/slotaudit/open-rtp-spec"
+abstract: "A draft format for one JSON file, served at /.well-known/rtp-disclosure.json, in which a licensed online casino could list per game the theoretical RTP of the version it offers. With a JSON Schema (draft 2020-12), an example for a fictional operator and a validator. No operator publishes this file today. Specification CC BY 4.0, validator MIT."
+keywords:
+  - "return to player"
+  - "RTP"
+  - "online casinos"
+  - "specification"
+  - "JSON Schema"
+  - "well-known URI"
