@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/Matzedoon/open-rtp-spec/blob/main/schema/rtp-disclosure.schema.json",
+  "$id": "https://github.com/slotaudit/open-rtp-spec/blob/main/schema/rtp-disclosure.schema.json",
   "title": "RTP disclosure file, version 0.1 (draft)",
   "description": "The theoretical RTP of the game versions a licensed online casino offers, served at /.well-known/rtp-disclosure.json. See SPEC.md.",
   "type": "object",

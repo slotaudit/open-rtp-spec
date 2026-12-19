@@ -23,7 +23,7 @@
   "author": "Matze Karajanov, SlotAudit (https://slotaudit.com)",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Matzedoon/open-rtp-spec"
+    "url": "https://github.com/slotaudit/open-rtp-spec"
   },
   "dependencies": {
     "ajv": "^8.17.1",
