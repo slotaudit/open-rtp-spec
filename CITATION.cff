@@ -4,6 +4,7 @@ type: software
 title: "open-rtp-spec: RTP disclosure file, version 0.1 (draft)"
 version: "0.1"
 date-released: 2026-12-19
+doi: 10.5281/zenodo.25420302
 authors:
   - family-names: Karajanov
     given-names: Matze

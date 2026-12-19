@@ -36,4 +36,4 @@ Specification, schema and example: CC BY 4.0. Validator code: MIT. See `LICENSE`
 
 ## How to cite
 
-SlotAudit, *RTP disclosure file, version 0.1 (draft)*, 19 December 2026, https://github.com/slotaudit/open-rtp-spec. `CITATION.cff` has the details.
+SlotAudit, *RTP disclosure file, version 0.1 (draft)*, 19 December 2026, https://github.com/slotaudit/open-rtp-spec, https://doi.org/10.5281/zenodo.25420302. `CITATION.cff` has the details.
