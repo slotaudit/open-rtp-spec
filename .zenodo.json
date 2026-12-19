@@ -1,0 +1,33 @@
+{
+  "upload_type": "software",
+  "title": "open-rtp-spec: RTP disclosure file, version 0.1 (draft)",
+  "version": "0.1",
+  "language": "eng",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "imprint_publisher": "SlotAudit",
+  "creators": [
+    {
+      "name": "Karajanov, Matze",
+      "affiliation": "SlotAudit"
+    }
+  ],
+  "description": "<p>A draft format for one JSON file, served at /.well-known/rtp-disclosure.json, in which a licensed online casino could list per game the theoretical RTP of the version it offers. With a JSON Schema (draft 2020-12), an example for a fictional operator and a validator. No operator publishes this file today. Specification CC BY 4.0, validator MIT.</p>",
+  "notes": "The specification text, the schema and the example are under CC BY 4.0; the validator in cli/ is under MIT.",
+  "keywords": [
+    "return to player",
+    "RTP",
+    "online casinos",
+    "specification",
+    "JSON Schema",
+    "well-known URI"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slotaudit.com/casinos",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    }
+  ]
+}
