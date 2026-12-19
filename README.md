@@ -28,7 +28,7 @@ SlotAudit (https://slotaudit.com), which reads the RTP that licensed casinos sta
 - [slotaudit-mcp](https://github.com/slotaudit/slotaudit-mcp): a read-only MCP server over the same data
 - [slotauditr](https://github.com/slotaudit/slotauditr): an R package to load the rounds and replay them as sessions
 
-All of them come from https://slotaudit.com, organisation https://github.com/slotaudit.
+All of them come from https://slotaudit.com, organisation https://github.com/slotaudit. The counted rounds and summary.csv are also on Kaggle: https://www.kaggle.com/datasets/matzekarajanov/slotaudit-counted-slot-rounds.
 
 ## Licence
 
