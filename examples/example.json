@@ -1,0 +1,40 @@
+{
+  "spec_version": "0.1",
+  "generated_at": "2026-12-19T09:00:00Z",
+  "site": "https://casino.example",
+  "contact": "mailto:rtp@casino.example",
+  "operator": {
+    "name": "Example Gaming Ltd (fictional)",
+    "licences": [
+      {
+        "regulator": "Example Gambling Authority (fictional)",
+        "jurisdiction": "XA",
+        "licence_id": "0000",
+        "register_url": "https://regulator.example/register/example-gaming"
+      }
+    ]
+  },
+  "games": [
+    {
+      "title": "Example Slot",
+      "studio": "Example Studio",
+      "studio_game_id": "ex-slot-01",
+      "page": "https://casino.example/games/example-slot",
+      "rtp_percent": 94.5,
+      "rtp_version": "94",
+      "modes": [
+        { "mode": "ante", "rtp_percent": 94.48 },
+        { "mode": "bonus_buy", "price_times_bet": 100, "rtp_percent": 94.5 }
+      ],
+      "effective_from": "2026-11-01"
+    },
+    {
+      "title": "Example Jackpot Slot",
+      "studio": "Example Studio",
+      "studio_game_id": "ex-jackpot-02",
+      "page": "https://casino.example/games/example-jackpot-slot",
+      "rtp_percent": 92.0,
+      "jackpot": { "name": "Example Network Jackpot", "included_in_rtp": false, "contribution_percent": 1.5 }
+    }
+  ]
+}

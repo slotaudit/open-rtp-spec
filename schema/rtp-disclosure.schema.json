@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Matzedoon/open-rtp-spec/blob/main/schema/rtp-disclosure.schema.json",
+  "title": "RTP disclosure file, version 0.1 (draft)",
+  "description": "The theoretical RTP of the game versions a licensed online casino offers, served at /.well-known/rtp-disclosure.json. See SPEC.md.",
+  "type": "object",
+  "required": ["spec_version", "generated_at", "site", "operator", "games"],
+  "additionalProperties": false,
+  "properties": {
+    "spec_version": { "const": "0.1" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "site": { "type": "string", "format": "uri", "pattern": "^https://[^/?#]+/?$" },
+    "contact": { "type": "string", "format": "uri", "pattern": "^(https://|mailto:)" },
+    "operator": {
+      "type": "object",
+      "required": ["name", "licences"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "licences": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["regulator", "jurisdiction"],
+            "additionalProperties": false,
+            "properties": {
+              "regulator": { "type": "string", "minLength": 1 },
+              "jurisdiction": { "$ref": "#/$defs/jurisdiction" },
+              "licence_id": { "type": "string", "minLength": 1 },
+              "register_url": { "type": "string", "format": "uri", "pattern": "^https?://" }
+            }
+          }
+        }
+      }
+    },
+    "games": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/game" }
+    }
+  },
+  "$defs": {
+    "jurisdiction": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}(-[A-Z0-9]{1,3})?$",
+      "description": "ISO 3166-1 alpha-2 code, or an ISO 3166-2 subdivision code such as CA-ON"
+    },
+    "percent": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 100,
+      "description": "Percent with at most two decimals (checked by the validator, since floating-point multipleOf is unreliable)"
+    },
+    "game": {
+      "type": "object",
+      "required": ["title", "studio", "rtp_percent"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "studio": { "type": "string", "minLength": 1 },
+        "studio_game_id": { "type": "string", "minLength": 1 },
+        "page": { "type": "string", "format": "uri", "pattern": "^https://" },
+        "rtp_percent": { "$ref": "#/$defs/percent" },
+        "rtp_version": { "type": "string", "minLength": 1 },
+        "modes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["mode", "rtp_percent"],
+            "additionalProperties": false,
+            "properties": {
+              "mode": { "enum": ["ante", "bonus_buy", "super_bonus_buy", "other"] },
+              "label": { "type": "string", "minLength": 1 },
+              "price_times_bet": { "type": "number", "exclusiveMinimum": 0 },
+              "rtp_percent": { "$ref": "#/$defs/percent" }
+            },
+            "if": { "properties": { "mode": { "const": "other" } } },
+            "then": { "required": ["label"] }
+          }
+        },
+        "jackpot": {
+          "type": "object",
+          "required": ["name", "included_in_rtp"],
+          "additionalProperties": false,
+          "properties": {
+            "name": { "type": "string", "minLength": 1 },
+            "included_in_rtp": { "type": "boolean" },
+            "contribution_percent": { "type": "number", "exclusiveMinimum": 0, "maximum": 100 }
+          }
+        },
+        "jurisdictions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/jurisdiction" }
+        },
+        "effective_from": { "type": "string", "format": "date" }
+      }
+    }
+  }
+}

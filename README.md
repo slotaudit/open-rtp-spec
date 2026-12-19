@@ -1,0 +1,26 @@
+# open-rtp-spec
+
+A draft format for one JSON file in which a licensed online casino can list, per game, the theoretical RTP (return to player) of the version it offers:
+
+```
+https://<host>/.well-known/rtp-disclosure.json
+```
+
+Many slots exist in several certified versions with different RTPs, and the casino picks the version it offers. Today the only way to see which one is to open each game and read its help screen. This file would put the same figures in one machine-readable place. It adds no new figure and no obligation.
+
+**Status: draft 0.1 (19 December 2026). No operator publishes this file today.** Comments and corrections are welcome as issues.
+
+## Files
+
+- `SPEC.md`: the format and its rules.
+- `schema/rtp-disclosure.schema.json`: the JSON Schema (draft 2020-12).
+- `examples/example.json`: a complete example for a fictional operator.
+- `cli/`: a small validator. From this folder: `cd cli && npm install`, then `node bin/rtp-disclosure-validate.mjs <host | https URL | file> [--json]`. Given a host, it fetches `/.well-known/rtp-disclosure.json`; it checks the schema and the rules in `SPEC.md` section 4 and changes nothing. Tests: `npm test`.
+
+## Who wrote it
+
+SlotAudit (https://slotaudit.com), which reads the RTP that licensed casinos state on their public game pages (https://slotaudit.com/casinos) and found that this takes opening one page per game. The draft is not tied to SlotAudit: anyone may implement, read or change it under its licence.
+
+## Licence
+
+Specification, schema and example: CC BY 4.0. Validator code: MIT. See `LICENSE` and `cli/LICENSE`.

@@ -1,0 +1,32 @@
+{
+  "name": "rtp-disclosure-validate",
+  "version": "0.1.0",
+  "description": "Checks an RTP disclosure file (/.well-known/rtp-disclosure.json) against the open-rtp-spec draft.",
+  "type": "module",
+  "bin": {
+    "rtp-disclosure-validate": "bin/rtp-disclosure-validate.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "schema"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "pretest": "node scripts/copy-schema.mjs",
+    "test": "node --test test/*.test.mjs",
+    "prepack": "node scripts/copy-schema.mjs"
+  },
+  "license": "MIT",
+  "author": "Matze Karajanov, SlotAudit (https://slotaudit.com)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Matzedoon/open-rtp-spec"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  }
+}
