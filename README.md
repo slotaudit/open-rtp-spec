@@ -30,6 +30,8 @@ SlotAudit (https://slotaudit.com), which reads the RTP that licensed casinos sta
 
 All of them come from https://slotaudit.com, organisation https://github.com/slotaudit. The counted rounds and summary.csv are also on Kaggle: https://www.kaggle.com/datasets/matzekarajanov/slotaudit-counted-slot-rounds.
 
+SlotAudit counts slot rounds in the studios' free demos and publishes every counted round as open data. Run by Matze Karajanov. No casino or studio pays for a number.
+
 ## Licence
 
 Specification, schema and example: CC BY 4.0. Validator code: MIT. See `LICENSE` and `cli/LICENSE`.
